@@ -396,7 +396,7 @@ const defaultProducts = [
   },
   {
     id: "p14",
-    title: "Rakto Purifier",
+    title: "Rakto",
     category: "Blood Purifiers",
     price: 158,
     variants: [
@@ -566,7 +566,8 @@ const Store = {
             const match = defaultProducts.find(dp => dp.id === p.id);
             if (match) {
               const priceChanged = p.price !== match.price || !p.variants || JSON.stringify(p.variants) !== JSON.stringify(match.variants);
-              const detailsChanged = !p.tagline || !p.benefits || JSON.stringify(p.benefits) !== JSON.stringify(match.benefits) || p.description !== match.description || p.ingredients !== match.ingredients;
+              const detailsChanged = !p.tagline || !p.benefits || JSON.stringify(p.benefits) !== JSON.stringify(match.benefits) || p.description !== match.description || p.ingredients !== match.ingredients || p.title !== match.title;
+              p.title = match.title;
               p.price = match.price;
               if (match.variants) p.variants = match.variants;
               p.tagline = match.tagline;
@@ -665,6 +666,7 @@ const Store = {
     this.products.forEach(p => {
       const match = defaultProducts.find(dp => dp.id === p.id);
       if (match) {
+        p.title = match.title;
         p.price = match.price;
         if (match.variants) p.variants = match.variants;
         p.tagline = match.tagline;
