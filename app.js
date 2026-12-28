@@ -50,7 +50,7 @@ const defaultProducts = [
       { size: "400ml", price: 227 }
     ],
     tagline: "A Boon For Ladies — Effective Tonic for Female Physiology",
-    description: "A Boon For Ladies - Effective tonic for female physiology. Unique remedy for menstrual complaints, acts directly on uterine muscles, increases motor activity of the uterus, stimulates ovaries, corrects backache & irregular menses, tones genito-urinary organs, and treats & prevents Leucorrhea, Dysmenorrhea, Menorrhagia and other menstrual disturbances.",
+    description: "A comprehensive formulation for menstrual disorders. Female Cordial has a potent pro-estrogenic agent Saraca indica which corrects estrogenic insufficiency and improves ovarian functions. It maintains nutritional balance and improves endometrial health, and restores emotional balance by relieving anxiety and tension with its mild tranquilizing agents like Withania somnifera and Emblica officinalis.",
     benefits: [
       "Acts directly on the uterine musculature and improves tone",
       "Stimulates normal functioning of ovaries and regulates hormonal balance",
@@ -60,7 +60,7 @@ const defaultProducts = [
       "Corrects irregular menses and relieves premenstrual tension",
       "Completely safe for long-term administration without side effects"
     ],
-    ingredients: "Ashoka, Lodhra, Shatavari, Ashwagandha, Triphala, Mulethi",
+    ingredients: "Ashok (Saraca indica), Shatawari (Asparagus racemosus), Ashwagandha (Withania somnifera), Lodhra (Symplocos racemosa), Yashtimadhu (Glycyrrhiza glabra), Amla (Emblica officinalis), Shunthi (Zingiber officinale), Daru-Haridra (Berberis aristata), Punarnava (Boerhavia diffusa)",
     image: "images/female cordial/39a0170c-2509-40ab-9900-507a166059bd.png",
     images: [
       "images/female cordial/39a0170c-2509-40ab-9900-507a166059bd.png",
@@ -82,7 +82,7 @@ const defaultProducts = [
       { size: "100ml", price: 83 }
     ],
     tagline: "For Prompt and Prolonged Relief from Bronchial Asthma",
-    description: "For prompt and prolonged relief from Bronchial Asthma. Rational combination of indigenous herbs that soothes acute inflammation by stimulating protective secretion, possesses exceptional tranquilizing properties, relaxes smooth muscles of the bronchi, and aids in prophylaxis of Bronchial Asthma, Spasmodic Bronchitis & Whooping Cough.",
+    description: "Reduces the frequency, severity, and duration of asthmatic attacks. It reduces the inflammation and constriction of the bronchi and thereby helps in easy breathing (exhalation) for asthma patients. It clears the airway by promoting expectoration of viscid sputum and thereby improves both inhalation and exhalation. Improves quality of life of asthmatics. Indicated in bronchial asthma, bronchitis, emphysema, and whooping cough.",
     benefits: [
       "Rational combination of indigenous herbs for respiratory comfort",
       "Soothes acute inflammation by stimulating protective mucosal secretions",
@@ -90,7 +90,7 @@ const defaultProducts = [
       "Relaxes smooth muscles of the bronchi and dilates airway passages",
       "Aids in effective prophylaxis of Bronchial Asthma, Spasmodic Bronchitis & Whooping Cough"
     ],
-    ingredients: "Vasa, Somlata, Kantkari, Yashtimadhu, Bharangi, Tulsi",
+    ingredients: "Devkusum (Syzygium aromaticum), Katuka (Picrorhiza kurroa), Bahera (Terminalia bellerica), Amrita (Tinospora cordifolia), Pippali (Piper longum), Shunthi (Zingiber officinale), Kali Mirch (Piper nigrum), Kantkari (Solanum xanthocarpus), Tulsi (Ocimum sanctum), Yashtimadhu (Glycyrrhiza glabra), Vasaka (Adhatoda vasica)",
     image: "images/asmarin 3/a7c5c0ec-663f-4f8a-9d98-b2d6c6d4aa08.png",
     images: [
       "images/asmarin 3/a7c5c0ec-663f-4f8a-9d98-b2d6c6d4aa08.png",
@@ -110,17 +110,15 @@ const defaultProducts = [
       { size: "200ml", price: 131 }
     ],
     tagline: "Restorative Tonic for Rapid Recovery — Chocolate Flavoured",
-    description: "Restorative Tonic for Rapid Recovery & General Health (palatable and pleasant chocolate flavoured). Necessary for growing children, pregnant & lactating women, and adults during convalescence & rundown conditions. Restores appetite & accelerates recovery, fights fatigue and stress, maintains a healthy heart and body, natural source of vitamins & minerals, restores and increases confidence, and can be used for both sexes.",
+    description: "Hemotone is a general and restorative tonic for rapid recovery. Restores appetite and accelerates recovery, fights fatigue & stress, maintains a healthy heart and body, and is necessary for growing children, pregnant & lactating women, and adults during convalescence & rundown conditions.",
     benefits: [
-      "Necessary for growing children, pregnant & lactating women, and during convalescence",
-      "Restores appetite and accelerates rapid nutritional recovery",
-      "Fights fatigue, weakness, mental stress, and physical exhaustion",
-      "Maintains a healthy heart, hemoglobin levels, and body vitality",
+      "Restores appetite and accelerates recovery",
+      "Fights fatigue & stress and maintains healthy heart and body",
+      "Necessary for growing children, pregnant & lactating women and adults during convalescence & rundown conditions",
       "Rich natural source of herbal vitamins, bio-available iron, and minerals",
-      "Restores strength, stamina, and overall vitality for both men and women",
       "Pleasant and palatable chocolate flavour easily accepted by children"
     ],
-    ingredients: "Lauh Bhasma, Punarnava, Draksha, Amalaki, Haritaki",
+    ingredients: "Amla (Emblica officinalis), Arjun (Terminalia arjuna), Ashwagandha (Withania somnifera), Bala (Sida cordifolia), Jatamansi (Nardostachys jatamansi), Shatawari (Asparagus racemosus), Vidharikanda (Pueraria tuberosa)",
     image: "images/hemotone/7e5bb579-7301-4f15-9f85-3780efe0c559.png",
     images: [
       "images/hemotone/7e5bb579-7301-4f15-9f85-3780efe0c559.png",
@@ -141,15 +139,15 @@ const defaultProducts = [
       { size: "30ml", price: 52 }
     ],
     tagline: "When Little Ones Are Troubled with Cold & Cough",
-    description: "Essential remedy when little ones are troubled with cold & cough. Makes expectoration easy and smooth, decreases production of muco-purulent & foul-smelling sputum, highly effective in WHOOPING COUGH, ACUTE BRONCHITIS and SORE THROAT, promotes undisturbed sleep, and is completely safe for infants and children.",
+    description: "Makes expectoration easy and smooth, decreases production of muco-purulent and foul-smelling sputum, highly effective in whooping cough, acute bronchitis and sore throat, promotes undisturbed sleep, and is completely safe for infants and children.",
     benefits: [
-      "Makes expectoration smooth, easy, and painless for infants",
-      "Decreases production of thick, muco-purulent, and foul-smelling sputum",
-      "Highly effective in Whooping Cough, Acute Bronchitis, and Sore Throat",
-      "Promotes restful and undisturbed sleep by clearing chest congestion",
-      "Completely safe, gentle, and alcohol-free formula for babies and children"
+      "Makes expectoration easy and smooth",
+      "Decreases production of muco-purulent and foul-smelling sputum",
+      "Highly effective in WHOOPING COUGH, ACUTE BRONCHITIS and SORE THROAT",
+      "Promotes undisturbed sleep",
+      "Completely safe for infants and children"
     ],
-    ingredients: "Vasaka, Kantakari, Pippali, Yashtimadhu, Honey",
+    ingredients: "Mulethi (Glycyrrhiza glabra), Kakrashringi (Pistacia integerrima), Kantkari (Solanum xanthocarpus), Tulsi (Ocimum sanctum), Kali Mirch (Piper nigrum)",
     image: "images/damarin'/54af6678-96d4-4605-a218-f163be406469.png",
     images: [
       "images/damarin'/54af6678-96d4-4605-a218-f163be406469.png",
@@ -170,7 +168,7 @@ const defaultProducts = [
       { size: "200ml", price: 124 }
     ],
     tagline: "Protect & Rejuvenate the LIVER — A Dependable Remedy for Liver Troubles",
-    description: "Protect & Rejuvenate the LIVER — A dependable remedy for liver troubles. Indicated in alcoholic and metabolic liver disorders, toxic, infective & viral hepatitis, non-obstructive jaundice, cirrhosis of the liver, mineral deficiency diseases, and helps in liver cell regeneration & all other liver troubles.",
+    description: "Livero is the most effective liver formula, which ensures optimum liver function through the protection of the hepatic parenchyma, and by way of its potent antioxidant properties. Livero neutralizes all kinds of toxins and poisons from food, water, air and medications — all sources of detrimental effects on the liver — counteracting those hard-to-avoid poisons and protecting one of the body's most important organs. Alcohol users in particular find Livero helpful in maintaining a healthier liver.",
     benefits: [
       "Indicated in alcoholic, toxic, infective & viral hepatitis",
       "Protects liver parenchyma against toxins, chemicals, and alcohol damage",
@@ -180,7 +178,7 @@ const defaultProducts = [
       "Corrects mineral deficiency diseases and improves metabolic absorption",
       "Time-tested herbal hepato-protective formulation"
     ],
-    ingredients: "Bhringraj, Bhumi Amla, Kalmegh, Kutki, Punarnava, Giloy",
+    ingredients: "Ajwain (Trachyspermum ammi), Amrita (Tinospora cordifolia), Kalmegh (Andrographis paniculata), Methi (Trigonella foenum-graecum), Punarnava (Boerhavia diffusa), Shunthi (Zingiber officinale), Khetpapra (Fumaria vaillantii)",
     image: "images/livero/235db2bc-95da-468b-9857-34234de0828f.png",
     images: [
       "images/livero/235db2bc-95da-468b-9857-34234de0828f.png",
@@ -201,16 +199,16 @@ const defaultProducts = [
       { size: "50ml", price: 53 }
     ],
     tagline: "An Effective, Safe and Essential Remedy for the Little Patient",
-    description: "An effective, safe and essential remedy for the little patient. Digestive and tonic for children and infants that improves general health of babies. Efficacious in dyspepsia, indigestion, general weakness and other gastric problems. Strengthening for stomach, liver, spleen etc., and cures many ailments e.g. Rickets, Fever, Cough, Liver dysfunction, Diarrhoea, Milk vomiting etc. A nutritional and pleasant tonic.",
+    description: "A healthy traditional option that ensures overall fitness for babies. Improves GI tract functions, corrects abdominal bloating & milk intolerance, promotes appetite & ensures healthy growth, ensures trouble-free teething, treats flatulence & colic, and improves general condition of marasmic infants & children.",
     benefits: [
-      "Essential digestive tonic that improves general health & immunity of babies",
-      "Efficacious in infant dyspepsia, indigestion, flatulence, and griping pain",
-      "Strengthens stomach, liver, spleen, and intestinal tract",
-      "Cures common pediatric ailments: rickets, fever, milk vomiting, and diarrhea",
-      "Helps in easy teething by preventing fever, loose motions, and restlessness",
-      "Nutritional, safe, and pleasant herbal drops trusted by mothers"
+      "Improves GI tract functions",
+      "Corrects abdominal bloating & milk intolerance",
+      "Promotes appetite & ensures healthy growth",
+      "Ensures trouble free teething",
+      "Treats flatulence & colic",
+      "Improves general condition of marasmic infants & children"
     ],
-    ingredients: "Amaltas, Haritaki, Ajwain, Sohaga, Mulethi, Senna",
+    ingredients: "Aqueous ext. derived from: Hansraj (Adiantum lunulatum), Anjir (Ficus carica), Saunf (Foeniculum vulgare), Mulethi (Glycyrrhiza glabra), Ajwain (Trachyspermum ammi)",
     image: "images/bal ghutti/443847a6-b214-4c08-a7fa-45f083cc209f.png",
     images: [
       "images/bal ghutti/443847a6-b214-4c08-a7fa-45f083cc209f.png",
@@ -232,7 +230,7 @@ const defaultProducts = [
       { size: "100ml", price: 83 }
     ],
     tagline: "An Outstanding Medicine for COUGH & COLD",
-    description: "An outstanding medicine for COUGH & COLD. Subdues cough immediately, loosens the mucous in bronchial passages, facilitates expectoration, highly effective in U.R.T.I., suitable for all ages, acts as a good bronchodilator, well tolerated with pleasant taste, and inhibits Tubercle Bacillus.",
+    description: "Kasol cough syrup is beneficial in both productive and dry cough. The peripheral antitussive action of Kasol cough syrup reduces bronchial mucosal irritation. Its anti-inflammatory activity reduces inflammation in the upper respiratory tract, especially in the pharynx and larynx. In addition, the anti-allergic, antimicrobial and immune resistance building properties provide relief from cough of varied etiology.",
     benefits: [
       "Subdues dry, irritating, and allergic cough promptly without sedation",
       "Loosens thick tenacious mucus in bronchial passages and eases expectoration",
@@ -242,7 +240,7 @@ const defaultProducts = [
       "Non-alcoholic, non-drowsy, well tolerated with a pleasant herbal taste",
       "Safe for individuals of all age groups from children to elders"
     ],
-    ingredients: "Tulsi, Mulethi, Pippali, Banaphsha, Satva Pudina, Honey",
+    ingredients: "Mulethi (Glycyrrhiza glabra), Adusa (Adhatoda vasica), Tulsi (Ocimum sanctum), Kateri (Solanum surattense), Bahera (Terminalia bellerica), Kali Mirch (Piper nigrum)",
     image: "images/kasol/6f280d5d-5422-4050-9678-49523bd41baa.png",
     images: [
       "images/kasol/6f280d5d-5422-4050-9678-49523bd41baa.png",
@@ -316,7 +314,7 @@ const defaultProducts = [
       { size: "400ml", price: 281 }
     ],
     tagline: "A Tried and Tested Drug to Restore Women's Health",
-    description: "A tried and tested drug to restore women's health. Multi-directional action over the body of women, re-establishes normal physiology in all respects, bestows absolute feminine health by natural medicines, corrects body imbalances without side or after effects, and is completely safe even if used for prolonged time. Balanced action of Ashoka, Amla, Punarnava, Vridhdaruk etc.",
+    description: "M-28 is a rational combination of invaluable indigenous herbs proven for their action as a uterine relaxant and uterine tonic. M-28 is a comprehensive treatment to combat various menstrual disorders. Its composition is regarded as ideal for the treatment of leucorrhoea of varied etiology. Prevents excessive menstrual loss, relieves dysmenorrhoea, pelvic pain, backache, leg cramps, and restores the function of ovary and endometrium.",
     benefits: [
       "Multi-directional therapeutic action on the female reproductive system",
       "Re-establishes normal physiological rhythms and regularizes menstrual cycle",
@@ -325,7 +323,7 @@ const defaultProducts = [
       "Balanced formulation of Ashoka, Amla, Punarnava, Vridhdaruk, and Lodhra",
       "Completely safe for prolonged administration"
     ],
-    ingredients: "Ashoka, Lodhra, Shatavari, Ashwagandha, Dashmoola",
+    ingredients: "Ashok (Saraca indica), Shatawari (Asparagus racemosus), Ashwagandha (Withania somnifera), Punarnava (Boerhavia diffusa), Lodhra (Symplocos racemosa), Yashtimadhu (Glycyrrhiza glabra), Amla (Emblica officinalis), Kinkirat (Acacia arabica), Shunthi (Zingiber officinale), Daru-Haridra (Berberis aristata), Vridhdaruk (Argyreia speciosa)",
     image: "images/m-28/15eb0dc6-8693-416e-8fa7-54ba94af1150.png",
     images: [
       "images/m-28/15eb0dc6-8693-416e-8fa7-54ba94af1150.png",
@@ -345,14 +343,15 @@ const defaultProducts = [
       { size: "30ml", price: 52 }
     ],
     tagline: "Quick Relief from Discomfort — Herbal Digestant for Infants & Children",
-    description: "Quick Relief from Discomfort situation — Herbal Digestant for Infants & Children. Treats indigestion, loss of appetite and dyspepsia, regulates peristalsis movement, acts as a carminative & bioavailability enhancer, and strengthens the digestive system of babies.",
+    description: "Mini Drops is a herbal digestive tonic for infants & children. Treats indigestion, loss of appetite and dyspepsia, regulates peristalsis movement, acts as a carminative and bio-availability enhancer, and strengthens the digestive system of babies.",
     benefits: [
-      "Fast acting relief from colic pain, abdominal distention, and flatulence",
-      "Treats infant indigestion, dyspepsia, and milk intolerance",
-      "Regulates natural peristalsis movement and prevents griping spasms",
-      "Acts as a gentle carminative and enhances intestinal bioavailability"
+      "Herbal digestive tonic for infants & children",
+      "Treats indigestion, loss of appetite and dyspepsia",
+      "Regulates the peristalsis movement",
+      "Carminative and bio-availability enhancer",
+      "Strengthens the digestive system of babies"
     ],
-    ingredients: "Dil Oil, Soya Oil, Pudina Satva, Sarjikakshara",
+    ingredients: "Ajwain (Trachyspermum ammi), Saunf (Foeniculum vulgare), Pippali (Piper longum)",
     image: "images/mini drops/2f1eab46-f1f2-4eb5-9b0a-df7e1bd8dd35.png",
     images: [
       "images/mini drops/2f1eab46-f1f2-4eb5-9b0a-df7e1bd8dd35.png",
@@ -402,14 +401,14 @@ const defaultProducts = [
       { size: "200ml", price: 158 }
     ],
     tagline: "Unique Blood Purifier for Clear, Glowing & Healthy Skin",
-    description: "Natural blood purifying syrup that clears toxins, cleanses skin congestion, and checks pimples, acne, and recurring skin rashes.",
+    description: "Very effective in treating problems like impurities in the blood, skin eruptions, pimples, boils, heat rashes, itching, nose bleeding, burning sensation while urination and general lassitude. Rakto is also useful as a diuretic and preventive for conditions arising during change of seasons. A unique remedy for better complexion and glow of skin.",
     benefits: [
       "Eliminates accumulated toxins and impurities from bloodstream and liver",
       "Checks pimples, persistent acne, blemishes, and dark spots",
       "Soothes and prevents recurrent boils, urticaria, eczema, and skin rashes",
       "Promotes clean blood circulation for a radiant, blemish-free complexion"
     ],
-    ingredients: "Anantmool, Khadir, Neem, Manjistha, Gorakhmundi, Chirata",
+    ingredients: "Manjistha (Rubia cordifolia), Harad (Terminalia chebula), Bahera (Terminalia bellerica), Amla (Emblica officinalis), Guruchi (Tinospora cordifolia), Tulsi (Ocimum sanctum), Daru Haridra (Berberis aristata), Nimbachal (Azadirachta indica), Pippali (Piper longum), Haridra (Curcuma longa), Rakt Chandan (Pterocarpus santalinus), Salsar (Shorea robusta), Chiraita (Swertia chirayita)",
     image: "images/rakto 3/a4d410e5-5931-4073-9f70-3c1a25b79020.png",
     images: [
       "images/rakto 3/a4d410e5-5931-4073-9f70-3c1a25b79020.png",
@@ -484,14 +483,14 @@ const defaultProducts = [
       { size: "30ml", price: 52 }
     ],
     tagline: "Hepatoprotective and Hepatocorrective — Ideal Formula for Infants",
-    description: "Hepatoprotective and Hepatocorrective — An ideal formula & unique remedy for liver disorders in infants. Restores normal liver functions, corrects many liver disorders, most valuable in toxic, viral & infective hepatitis and jaundice, effective in infantile cirrhosis of the liver, and improves the digestive system.",
+    description: "Livero is the most effective liver formula, which ensures optimum liver function through the protection of the hepatic parenchyma, and by way of its potent antioxidant properties. Livero neutralizes all kinds of toxins and poisons from food, water, air and medications — protecting one of the body's most important organs (available in 30 ml pediatric drops presentation).",
     benefits: [
       "Specially calibrated pediatric formula for infantile liver disorders",
       "Restores normal hepatic enzyme functions and liver metabolic capacity",
       "Valuable in viral, toxic, and infective neonatal hepatitis & jaundice",
       "Aids in pediatric liver cell defense and enhances digestive assimilation"
     ],
-    ingredients: "Bhringraj, Bhumi Amla, Kalmegh, Kutki, Punarnava, Giloy",
+    ingredients: "Ajwain (Trachyspermum ammi), Amrita (Tinospora cordifolia), Kalmegh (Andrographis paniculata), Methi (Trigonella foenum-graecum), Punarnava (Boerhavia diffusa), Shunthi (Zingiber officinale), Khetpapra (Fumaria vaillantii)",
     image: "images/livero drops/bf4a698f-b089-415f-98bd-3031fde6f6cc.png",
     images: [
       "images/livero drops/bf4a698f-b089-415f-98bd-3031fde6f6cc.png",
@@ -560,7 +559,7 @@ const Store = {
             const match = defaultProducts.find(dp => dp.id === p.id);
             if (match) {
               const priceChanged = p.price !== match.price || !p.variants || JSON.stringify(p.variants) !== JSON.stringify(match.variants);
-              const detailsChanged = !p.tagline || !p.benefits || JSON.stringify(p.benefits) !== JSON.stringify(match.benefits);
+              const detailsChanged = !p.tagline || !p.benefits || JSON.stringify(p.benefits) !== JSON.stringify(match.benefits) || p.description !== match.description || p.ingredients !== match.ingredients;
               p.price = match.price;
               if (match.variants) p.variants = match.variants;
               p.tagline = match.tagline;
@@ -569,6 +568,7 @@ const Store = {
               if (!p.images || p.images.length === 0) p.images = [...match.images];
               if (!p.dosage) p.dosage = match.dosage;
               if (match.description) p.description = match.description;
+              if (match.ingredients) p.ingredients = match.ingredients;
               if ((priceChanged || detailsChanged) && isFirebaseActive && db) {
                 db.collection('products').doc(p.id).set(p).catch(err => console.error("Firestore details sync error:", err));
               }
@@ -668,6 +668,7 @@ const Store = {
           p.dosage = match.dosage;
         }
         if (match.description) p.description = match.description;
+        if (match.ingredients) p.ingredients = match.ingredients;
       } else {
         if (!p.dosage) {
           p.dosage = "Take 1 to 2 teaspoonfuls (5-10 ml) twice daily after meals, or as directed by a physician.";
