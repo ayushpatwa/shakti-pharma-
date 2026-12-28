@@ -957,7 +957,7 @@ function initAuth() {
             <a href="#admin" class="btn-primary" style="padding:0.4rem 0.9rem; font-size:0.85rem;">Control Panel</a>
           </div>
         `;
-        adminNavBtn.style.display = 'inline-flex';
+        adminNavBtn.style.display = 'none';
       } else {
         // Customer account state
         authContainer.innerHTML = `
