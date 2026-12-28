@@ -437,7 +437,7 @@ const defaultProducts = [
       "Indicated in nausea & vomiting associated with any disease, Travel and Motion sickness",
       "Also useful in Morning sickness, Nausea and Vomiting of pregnancy"
     ],
-    ingredients: "Elaichi, Pudina, Kapoor, Dalchini, Jaiphal, Nimbu",
+    ingredients: "Each 5 ml contains aqueous ext. derived from: Jatiphall (Myristic) 20 mg, Lawang (Caryophyllum) 20 mg, Amlavet (Garcinia pedunculata) 50 mg, Badi Ilaichi (Amomum subulatum) 20 mg, Amla (Emblica officinalis) 50 mg, Yashtimadhu (Glycyrrhiza glabra) 50 mg, Flavoured Syrup qs",
     image: "images/vomitex/fca5280f-8a81-4343-b171-057f5ae84b09.png",
     images: [
       "images/vomitex/fca5280f-8a81-4343-b171-057f5ae84b09.png",
