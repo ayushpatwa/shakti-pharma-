@@ -379,7 +379,7 @@ const defaultProducts = [
       "Relieves sprains, sports strains, frozen shoulder, and muscular fatigue",
       "Fast warming effect increases local blood circulation to speed up recovery"
     ],
-    ingredients: "Gandhapura Oil, Nilgiri Oil, Maha Narayan Oil, Kapoor, Pudina Satva",
+    ingredients: "Each 10 ml contains aqueous ext. derived from: Devdar (Cedrus deodara) 600 mg, Ashwagandha (Withania somnifera) 600 mg, Kuth (Saussurea lappa) 600 mg, Jatamansi (Nardostachys jatamansi) 600 mg, Sonth (Zingiber officinale) 600 mg, Van Haridra (Curcuma aromatica) 500 mg, Kayphal (Myrica esculenta) 300 mg, Dalchini (Cinnamomum zeylanicum) 200 mg, Kuchala (Strychnos nux-vomica) 100 mg, Rason (Allium sativum) 200 mg, Makoy (Solanum nigrum) 200 mg, Tamrapard (Nicotiana tabacum) 300 mg, Til Tel (Sesamum indicum) 5 mg, Eucalyptus Tel (Eucalyptus globulus) 5 mg",
     image: "images/mobi. oil/5d0a7e29-da49-404e-89cd-d8d9cae37bd8.png",
     images: [
       "images/mobi. oil/5d0a7e29-da49-404e-89cd-d8d9cae37bd8.png",
