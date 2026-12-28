@@ -898,11 +898,18 @@ main {
   font-size: 0.85rem;
   color: var(--text-light);
   line-height: 1.5;
-  height: 4.5rem;
   overflow: hidden;
   display: -webkit-box;
+  line-clamp: 3;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
+  margin-bottom: 0.35rem;
+}
+
+.product-ingredients-preview {
+  margin-top: 0.35rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed rgba(67, 104, 80, 0.15);
 }
 
 .product-meta {
