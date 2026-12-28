@@ -463,7 +463,7 @@ const defaultProducts = [
       "Nourishes nervous tissues with Medhya Rasayanas like Brahmi and Shankhpushpi",
       "Ideal mental tonic for students during exams, working professionals, and seniors"
     ],
-    ingredients: "Brahmi, Shankhpushpi, Ashwagandha, Jyotishmati, Jatamansi, Vacha",
+    ingredients: "Each 10 ml contains: Shankhpushpi (Convolvulus pluricaulis) 800 mg, Brahmi (Centella asiatica) 700 mg, Ashwagandha (Withania somnifera) 700 mg, Bhringraj (Eclipta alba) 700 mg, Shatavari (Asparagus racemosus) 700 mg, Dudhvach (Paris polyphylla) 700 mg, Malkangani (Celastrus paniculatus) 700 mg, Sugar 4 mg, Sodium benzoate 1%, Flavour khas 0.05 ml",
     image: "images/Brain syrup/cd54a287-434a-4bc5-b797-67e33f6107c9.png",
     images: [
       "images/Brain syrup/cd54a287-434a-4bc5-b797-67e33f6107c9.png",
