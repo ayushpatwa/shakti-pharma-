@@ -267,7 +267,7 @@ const defaultProducts = [
       "Regulates bowel movements, eliminates bloating, and improves nutrient absorption",
       "Improves digestion without causing acid rebound or gastric irritation"
     ],
-    ingredients: "Chitrak, Pippali, Haritaki, Ajwain, Jeerak, Shunthi",
+    ingredients: "Each 10 ml contains: Sonth (Zingiber officinale) 200 mg, Saunf (Foeniculum vulgare) 25 mg, Podina (Mentha piperita) 100 mg, Ajmod (Carum roxburghianum) 100 mg, Harad (Terminalia chebula) 50 mg, Jeera (Cuminum cyminum) 100 mg, Nagkeshar (Mesua ferrea) 60 mg, Anardana (Punica granatum) 50 mg, Bhringraj (Eclipta alba) 50 mg, Kali Mirch (Piper nigrum) 30 mg, Piper (Piper longum) 30 mg, Gulab (Rosa alba) 25 mg, Nagarmotha (Cyperus scariosus) 25 mg, Elaichi Chhoti (Elettaria cardamomum) 25 mg, Vaividang (Embelia ribes) 50 mg, Saindhav Namak (Rock salt) 25 mg, Nausadar Sudh (Ammonium chloride) 25 mg, Kapoor (Cinnamomum camphora) 25 mg, Sugar 7 mg, Sodium benzoate 0.10 gm, Flavour pineapple 0.05 ml",
     image: "images/apitite/77aade59-660e-4743-99f8-e67826964051.png",
     images: [
       "images/apitite/77aade59-660e-4743-99f8-e67826964051.png",
