@@ -600,6 +600,53 @@ main {
   margin-bottom: 0.75rem;
 }
 
+.ayurveda-base-box,
+.ayurveda-nutshell-box {
+  max-width: 880px;
+  margin: 2.75rem auto 0 auto;
+  padding-top: 2.5rem;
+  border-top: 1px dashed rgba(67, 104, 80, 0.2);
+}
+
+.ayurveda-base-box p {
+  font-size: 0.96rem;
+  color: var(--text-light);
+  line-height: 1.75;
+  margin-bottom: 1rem;
+}
+
+.ayurveda-aims-list {
+  margin: 0.5rem 0 1.25rem 1.5rem;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.ayurveda-nutshell-box {
+  text-align: center;
+}
+
+.nutshell-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  text-align: left;
+  padding: 0;
+}
+
+.nutshell-list li {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--secondary);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.25rem;
+  font-size: 0.92rem;
+  color: var(--text-light);
+  line-height: 1.65;
+  box-shadow: var(--shadow-sm);
+}
+
 @media (max-width: 768px) {
   .ayurveda-section {
     padding: 2rem 1.25rem;
