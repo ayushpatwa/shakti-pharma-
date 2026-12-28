@@ -50,7 +50,7 @@ const defaultProducts = [
       { size: "400ml", price: 227 }
     ],
     tagline: "A Boon For Ladies — Effective Tonic for Female Physiology",
-    description: "A comprehensive formulation for menstrual disorders. Female Cordial has a potent pro-estrogenic agent Saraca indica which corrects estrogenic insufficiency and improves ovarian functions. It maintains nutritional balance and improves endometrial health, and restores emotional balance by relieving anxiety and tension with its mild tranquilizing agents like Withania somnifera and Emblica officinalis.",
+    description: "A comprehensive formulation for menstrual disorders. FEMALE CORDIAL has a potent pro-estrogenic agent Saraca indica which corrects estrogenic insufficiency and improves ovarian functions; It maintains nutritional balance and improves endometrial health; It restores emotional balance by relieving anxiety and tension with its mild tranquilizing agents like Withania somnifera, Emblica officinalis.",
     benefits: [
       "Unique remedy for menstrual complaints",
       "Acts directly on the uterine muscles",
@@ -82,7 +82,7 @@ const defaultProducts = [
       { size: "100ml", price: 83 }
     ],
     tagline: "For Prompt and Prolonged Relief from Bronchial Asthma",
-    description: "Reduces the frequency, severity, and duration of asthmatic attacks. It reduces the inflammation and constriction of the bronchi and thereby helps in easy breathing (exhalation) for asthma patients. It clears the airway by promoting expectoration of viscid sputum and thereby improves both inhalation and exhalation. Improves quality of life of asthmatics. Indicated in bronchial asthma, bronchitis, emphysema, and whooping cough.",
+    description: "Reduces the frequency, severity and duration of asthmatic attacks. It reduces the inflammation and constriction of the bronchi and thereby helps in easy breathing (exhalation) for asthma patient. It clears the airway by promoting expectoration of viscid sputum and thereby improves both inhalation and exhalation. Improves quality of life of asthmatics. Indicated in bronchial asthma, bronchitis, emphysema whooping cough.",
     benefits: [
       "Rational combination of indigenous herbs",
       "Soothes the acute inflammation by stimulating protective secretion",
@@ -110,7 +110,7 @@ const defaultProducts = [
       { size: "200ml", price: 131 }
     ],
     tagline: "Restorative Tonic for Rapid Recovery — Chocolate Flavoured",
-    description: "Hemotone is a general and restorative tonic for rapid recovery. Restores appetite and accelerates recovery, fights fatigue & stress, maintains a healthy heart and body, and is necessary for growing children, pregnant & lactating women, and adults during convalescence & rundown conditions.",
+    description: "Hemotone is general and restorative tonic for rapid recovery • Restores appetite and accelerates recovery • Fights fatigue & stress and maintains healthy heart and body • Necessary for growing children, pregnant & lactating women and adults during convalescence & rundown conditions.",
     benefits: [
       "Necessary for growing children, pregnant & lactating women, and adults during convalescence & rundown conditions",
       "Restores appetite & accelerates recovery",
@@ -142,7 +142,7 @@ const defaultProducts = [
       { size: "30ml", price: 52 }
     ],
     tagline: "When Little Ones Are Troubled with Cold & Cough",
-    description: "Makes expectoration easy and smooth, decreases production of muco-purulent and foul-smelling sputum, highly effective in whooping cough, acute bronchitis and sore throat, promotes undisturbed sleep, and is completely safe for infants and children.",
+    description: "Makes expectoration easy and smooth. Decreases production of muco purulent and foul smelling sputum. Highly effective in WHOOPING COUGH, ACUTE BRONCHITIS and SORE THROAT. Promotes undisturbed sleep. Completely safe for infants and children.",
     benefits: [
       "Makes expectoration easy and smooth",
       "Decreases production of muco-purulent and foul-smelling sputum",
@@ -171,7 +171,7 @@ const defaultProducts = [
       { size: "200ml", price: 124 }
     ],
     tagline: "Protect & Rejuvenate the LIVER — A Dependable Remedy for Liver Troubles",
-    description: "Livero is the most effective liver formula, which ensures optimum liver function through the protection of the hepatic parenchyma, and by way of its potent antioxidant properties. Livero neutralizes all kinds of toxins and poisons from food, water, air and medications — all sources of detrimental effects on the liver — counteracting those hard-to-avoid poisons and protecting one of the body's most important organs. Alcohol users in particular find Livero helpful in maintaining a healthier liver.",
+    description: "Livero is the most effective liver formula, which ensures optimum liver function through the protection of the hepatic parenchyma, and by way of its potent antioxidant properties. Livero neutralizes all kind of toxins and poisons from food, water, air and medications, all sources of detrimental effects on the liver. Counteracting those hard to avoid poisons and protecting one of the body's most important organs. Alcohol users in particular find Livero helpful in maintaining a healthier liver.",
     benefits: [
       "Alcoholic and Metabolic Liver Disorders",
       "Toxic, Infective & Viral Hepatitis",
@@ -202,7 +202,7 @@ const defaultProducts = [
       { size: "50ml", price: 53 }
     ],
     tagline: "An Effective, Safe and Essential Remedy for the Little Patient",
-    description: "A healthy traditional option that ensures overall fitness for babies. Improves GI tract functions, corrects abdominal bloating & milk intolerance, promotes appetite & ensures healthy growth, ensures trouble-free teething, treats flatulence & colic, and improves general condition of marasmic infants & children.",
+    description: "A Healthy traditional option and Ensures overall fitness for babies. Improves GI tract functions. Corrects abdominal bloating & milk intolerance. Promotes appetite & ensures healthy growth. Ensures trouble free teething. Treats flatulence & colic. Improve general condition of marasmic infants & children.",
     benefits: [
       "Digestive and tonic for children and infants",
       "Improves the general health of the babies",
@@ -233,7 +233,7 @@ const defaultProducts = [
       { size: "100ml", price: 83 }
     ],
     tagline: "An Outstanding Medicine for COUGH & COLD",
-    description: "Kasol cough syrup is beneficial in both productive and dry cough. The peripheral antitussive action of Kasol cough syrup reduces bronchial mucosal irritation. Its anti-inflammatory activity reduces inflammation in the upper respiratory tract, especially in the pharynx and larynx. In addition, the anti-allergic, antimicrobial and immune resistance building properties provide relief from cough of varied etiology.",
+    description: "Kasol cough syrup is beneficial in both productive and dry cough. The peripheral antitussive action of Kasol cough syrup reduces the bronchial mucosal irritation. Kasol cough syrup's anti-inflammatory activity reduces inflammation in the upper respiratory tract, especially in the pharynx and larynx. In addition, the anti-allergic, antimicrobial and immune resistance building properties provide relief from cough of varied etiology.",
     benefits: [
       "Subdues cough immediately",
       "Loosens the mucous in the bronchial passages",
@@ -318,7 +318,7 @@ const defaultProducts = [
       { size: "400ml", price: 281 }
     ],
     tagline: "A Tried and Tested Drug to Restore Women's Health",
-    description: "M-28 is a rational combination of invaluable indigenous herbs proven for their action as a uterine relaxant and uterine tonic. M-28 is a comprehensive treatment to combat various menstrual disorders. Its composition is regarded as ideal for the treatment of leucorrhoea of varied etiology. Prevents excessive menstrual loss, relieves dysmenorrhoea, pelvic pain, backache, leg cramps, and restores the function of ovary and endometrium.",
+    description: "M-28 is a rational combination of invaluable indigenous herbs which proven for their action as uterine relaxant and uterine tonic. M-28 is the comprehensive treatment to combat various menstrual disorders. The composition of M-28 is regarded as ideal for the treatment of leucorrhoea of varied etiology. Prevents excessive menstrual loss. Relieves dysmenorrhoea, pelvic pain, backache, leg cramps. Restores the function of ovary and endometrium.",
     benefits: [
       "Multi-directional action over the body of women",
       "Re-establishes the normal physiology in all respect",
@@ -347,7 +347,7 @@ const defaultProducts = [
       { size: "30ml", price: 52 }
     ],
     tagline: "Quick Relief from Discomfort — Herbal Digestant for Infants & Children",
-    description: "Mini Drops is a herbal digestive tonic for infants & children. Treats indigestion, loss of appetite and dyspepsia, regulates peristalsis movement, acts as a carminative and bio-availability enhancer, and strengthens the digestive system of babies.",
+    description: "Mini Drops is herbal digestive tonic for infants & children. Treats indigestion, loss of appetite and dyspepsia. Regulates the peristalsis movement. Carminative and bio-availability enhancer. Strengthening for digestive systems of babies.",
     benefits: [
       "Treats Indigestion, loss of appetite and dyspepsia",
       "Regulates the peristalsis movement",
@@ -404,7 +404,7 @@ const defaultProducts = [
       { size: "200ml", price: 158 }
     ],
     tagline: "Unique Blood Purifier for Clear, Glowing & Healthy Skin",
-    description: "Very effective in treating problems like impurities in the blood, skin eruptions, pimples, boils, heat rashes, itching, nose bleeding, burning sensation while urination and general lassitude. Rakto is also useful as a diuretic and preventive for conditions arising during change of seasons. A unique remedy for better complexion and glow of skin.",
+    description: "Very effective in treating problems like impurities in the blood, skin eruptions, pimples, boils, heat rashes, itching, nose bleeding, burning sensation while urination and general lassitude. Rakto is also useful as a diuretic and preventive for conditions arising during change of seasons. Unique remedy for better complexion and glowness of skin.",
     benefits: [
       "Hemogogue and Hematinic Tonic",
       "Indicated in Blood and Skin Diseases of all types",
