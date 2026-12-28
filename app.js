@@ -286,15 +286,15 @@ const defaultProducts = [
     variants: [
       { size: "100gm", price: 155 }
     ],
-    tagline: "Natural Herbal Immunity Booster Recommended by Ministry of AYUSH",
-    description: "Natural health protection powder recommended by the Ministry of AYUSH. Strengthens body defense mechanisms and supports general respiratory wellness.",
+    tagline: "Boost Your Immunity With Shakti Ayush Kwath (Kadha)",
+    description: "Natural health protection powder recommended by the Ministry of AYUSH. Strengthens body defense mechanisms and supports general respiratory wellness. Composition (BPN, each 100 gm. contains): Sunthi (2 Part), Kali Mirch (1 Part), Tulsi (4 Part), Dalchini (2 Part).",
     benefits: [
       "Fortifies immune response against viral pathogens and seasonal infections",
-      "Potent synergistic antioxidant blend of Tulsi, Dalchini, Sunthi & Krishna Marich",
+      "Potent synergistic antioxidant blend of Tulsi, Dalchini, Sunthi & Kali Mirch",
       "Supports general respiratory wellness and relieves throat discomfort",
       "100% pure authentic formula as per official Ministry of AYUSH guidelines"
     ],
-    ingredients: "Tulsi, Dalchini, Sunthi, Krishna Marich",
+    ingredients: "Sunthi (Zingiber officinale) 2 Part, Kali Mirch (Piper nigrum) 1 Part, Tulsi (Ocimum sanctum) 4 Part, Dalchini (Cinnamomum zeylanicum) 2 Part",
     image: "images/ayush kwath 3/39c11c28-bded-44ee-90c3-75c4a6e7eab0.png",
     images: [
       "images/ayush kwath 3/39c11c28-bded-44ee-90c3-75c4a6e7eab0.png",
@@ -427,15 +427,15 @@ const defaultProducts = [
       { size: "50ml", price: 54 },
       { size: "100ml", price: 90 }
     ],
-    tagline: "When Safety is Your Concern & Efficacy is Your Need",
-    description: "The proven herbal antinauseant and antiemetic medicine (when safety is your concern and efficacy is your need). Highly effective, safe and gentle in all patients. Specially recommended in Hyperemesis gravidarum. With additional benefit of GINGER (as effective as Metoclopramide in managing nausea & vomiting). Free from drowsiness and extrapyramidal symptoms. Indicated in nausea & vomiting associated with any disease, travel and motion sickness, and morning sickness of pregnancy.",
+    tagline: "When safety is your concern, and efficacy is your need",
+    description: "The proven herbal Antinauseant and Antiemetic medicine. Highly effective, safe and gentle in all patients. Specially recommended in Hyperemesis gravidarum. With additional benefit of GINGER, a well known herbal antiemetic, which is as effective as Metoclopramide in the management of Nausea and Vomiting. Excellent safety profile, free from Drowsiness and extrapyramidal symptoms. Indicated in nausea & vomiting associated with any disease, Travel and Motion sickness. Also useful in Morning sickness, Nausea and Vomiting of pregnancy.",
     benefits: [
-      "Proven herbal antinauseant and antiemetic medicine with high clinical efficacy",
-      "Specially recommended in morning sickness & Hyperemesis Gravidarum in pregnancy",
-      "Enriched with ginger, matching modern antiemetic efficacy naturally",
-      "Completely free from drowsiness, sedation, and extrapyramidal symptoms",
-      "Fast relief from motion sickness, travel nausea, and vomiting of diverse etiologies",
-      "Gentle and safe for infants, children, adults, and expectant mothers"
+      "Highly effective, safe and gentle in all patients",
+      "Specially recommended in Hyperemesis gravidarum",
+      "With additional benefit of GINGER, a well known herbal antiemetic, which is as effective as Metoclopramide in the management of Nausea and Vomiting",
+      "Excellent safety profile, free from Drowsiness and extrapyramidal symptoms",
+      "Indicated in nausea & vomiting associated with any disease, Travel and Motion sickness",
+      "Also useful in Morning sickness, Nausea and Vomiting of pregnancy"
     ],
     ingredients: "Elaichi, Pudina, Kapoor, Dalchini, Jaiphal, Nimbu",
     image: "images/vomitex/fca5280f-8a81-4343-b171-057f5ae84b09.png",
