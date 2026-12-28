@@ -906,16 +906,21 @@ main {
 }
 
 .product-ingredients-preview {
-  margin-top: 0.35rem;
-  padding-top: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.65rem;
   border-top: 1px dashed rgba(67, 104, 80, 0.15);
+  overflow: hidden;
+  display: -webkit-box;
+  line-clamp: 3;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
 }
 
 .product-meta {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: auto;
+  margin-top: 0.25rem;
   padding-top: 0.75rem;
   border-top: 1px solid rgba(0,0,0,0.05);
 }
